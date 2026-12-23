@@ -1,0 +1,5 @@
+parameter,true_dgp,gradient_descent,normal_equation
+fixed_cost_intercept,180000.0,185299.3282,185299.3282
+n_operations,42.5,43.835,43.835
+headcount,6800.0,6618.5051,6618.5051
+overtime_hours,115.0,69.5182,69.5182

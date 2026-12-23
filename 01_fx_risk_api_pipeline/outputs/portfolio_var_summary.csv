@@ -1,0 +1,2 @@
+portfolio_mad,parametric_var_95_pct,parametric_var_95_mad,historical_var_95_pct,historical_var_95_mad,parametric_var_99_pct,parametric_var_99_mad,historical_var_99_pct,historical_var_99_mad,expected_shortfall_95_pct,expected_shortfall_95_mad,data_source_mode
+1000000.0,0.5577,5576.83,0.5853,5852.94,0.7805,7805.29,0.7999,7999.15,0.7136,7135.77,SYNTHETIC_DEMO

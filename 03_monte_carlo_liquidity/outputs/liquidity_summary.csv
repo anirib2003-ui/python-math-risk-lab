@@ -1,0 +1,2 @@
+n_simulations,python_loop_sec,numpy_vectorized_sec,speedup_factor,ending_cash_P5_mad,ending_cash_P50_mad,ending_cash_P95_mad,min_cash_P5_mad,min_cash_P50_mad,min_cash_P95_mad,prob_cash_deficit_pct,cvar_95_min_cash_mad,recommended_buffer_95_mad
+10000,0.1277,0.0031,41.7,65311.07,802149.95,1526418.69,-67678.65,338692.16,564024.55,7.19,-233954.39,67678.65
